@@ -1,33 +1,32 @@
 # hello! i'm ray
 
-test engineering @ computer hardware company | bachelor of data sci | EE degree in progress | music, guitar, and rhythm game lover
+test engineering AI robotics tech @ robotics company | ex test engineering tech @ computer hardware company | B.A. data science | A.S. bridge M.S. electrical engineering in progress | lover of guitar, music, rock climbing, and rhythm games 
 
-## what I'm up to!
+i like working where hardware, software, and data meet. outside of work i build embedded, ML, and self hosting projects and document all of it here!
 
-- **[ESP32 Chord Recognizer](https://github.com/raymndb/esp32-chord-recognizer)**: chord recognition on an ESP32, combining data science, electrical engineering, and music (WIP)
-- **[my portfolio](https://raymndb.com/)**: to really help capture all that i'm up to!
-- **[Mac's Matrix](https://macsmatrix.com)**: a music theory learning tool/hub for my friend and guitar teacher
-- **homelab**: turning an office PC into a home server for self-hosting and experiments
-- working toward a masters in Electrical Engineering and exploring what comes next!
+## projects
 
----
+- **[ESP32 Chord Recognizer](https://github.com/raymndb/esp32-chord-recognizer)** (WIP): an ESP32-S3 that listens to my guitar and names the chord, with the model running on the board
+- **[homelab](https://github.com/raymndb/homelab)** (WIP): an old office PC turned into a Proxmox server for self-hosting and ML/embedded dev
+- **pose-mimicking Gundam** (up next): a Gundam model whose arm copies mine, using MediaPipe pose estimation and ESP32-driven servos
+- **[Mac's Matrix](https://macsmatrix.com)**: a subscription music education platform for my guitar teacher, built on Cloudflare Workers + Stripe
+- **[osu! EZ Offset](https://github.com/raymndb/osu-EZ-Offset)**: a C# audio offset calculator for rhythm games
+- **[predicting overstimulation](https://github.com/raymndb/predicting-overstimulation)**: a team stats study in R (k-NN at 0.977 AUC)
+- more on **[raymndb.com](https://raymndb.com/)**
 
-## what I can do
+## what i can do
 
-**Hardware & Test**
-![Hardware](https://img.shields.io/badge/Server_Validation-0076CE?style=flat-square)
-![Electrical](https://img.shields.io/badge/Electrical_Engineering-555555?style=flat-square)
-![Embedded](https://img.shields.io/badge/Arduino_/_ESP32-00979D?style=flat-square&logo=arduino&logoColor=white)
-
-**Data & Cloud**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![C++](https://img.shields.io/badge/C/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
----
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
 
 ## connect with me!
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/raybro)
-- ✉️ rb221970@gmail.com
+🌐 [raymndb.com](https://raymndb.com/) · 💼 [LinkedIn](https://www.linkedin.com/in/raybro/) · ✉️ rb221970@gmail.com
