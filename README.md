@@ -1,6 +1,6 @@
 # hello! i'm ray
 
-test engineering AI robotics tech @ robotics company | ex test engineering tech @ computer hardware company | B.A. data science | A.S. bridge M.S. electrical engineering in progress | lover of guitar, music, rock climbing, and rhythm games 
+testing robots @ robotics company | ex test engineering tech @ computer hardware company | B.A. data science | A.S. bridge M.S. electrical engineering in progress | lover of guitar, music, rock climbing, and rhythm games 
 
 i like working where hardware, software, and data meet. outside of work i build embedded, ML, and self hosting projects and document all of it here!
 
