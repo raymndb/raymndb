@@ -1,5 +1,5 @@
 #### hello!! i go by raymond, or ray for short
-R&D/test engineer. bachelor of data sci, bridge meng electrical & computer engineer masters in progress. lover of guitar, music, rock climbing, and rhythm games. i enjoy working where hardware, software, and data meet. outside of work i build embedded, ML, and self hosting projects and document all (well, most of it) here. a good majority of my history is tucked away on private repos, but are showcased on my portfolio: **[raymndb.com](https://raymndb.com/)**
+R&D/test engineer. bachelor of data sci, bridge meng electrical & computer engineering masters in progress. lover of guitar, music, rock climbing, and rhythm games. i enjoy working where hardware, software, and data meet. outside of work i build embedded, ML, and self hosting projects and document all (well, most of it) here. a good majority of my history is tucked away on private repos, but are showcased on my portfolio: **[raymndb.com](https://raymndb.com/)**
 
 #### current working projects
 - **[ESP32 Chord Recognizer](https://github.com/raymndb/esp32-chord-recognizer)**: a devboard running a model that listens to my guitar and names the chord
