@@ -13,7 +13,7 @@ R&D/test engineer. bachelor of data sci, bridge meng electrical & computer engin
 - **[predicting overstimulation](https://github.com/raymndb/predicting-overstimulation)**: a team stats study in R exploring a real world multivariate statistical analysis application 
 
 
-#### skills and stuffs
+#### skills & commonly interacted platforms 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
